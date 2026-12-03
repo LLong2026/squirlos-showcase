@@ -6,6 +6,7 @@
   "public_key_sha256": "20791f3e3405f5f50b6c3638d82b3c8c71820c95ddf271f082699c361658ae3b",
   "grant_id": "GR-547769cb550a96ce",
   "grant_fingerprint": "20791f3e3405f5f5",
+  "key_fingerprint_16": "20791f3e3405f5f5",
   "enrolment_nonce": "21ece0bb52f35aaddd4cf9ec9b72c8a7b230a1778d546d7e9aed0227f0db6645",
   "enrolled_at": "2026-12-02T00:00:00Z",
   "enrolment_type": "registry-derived",
