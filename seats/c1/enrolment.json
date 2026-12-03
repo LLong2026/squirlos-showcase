@@ -1,7 +1,7 @@
 {
   "version": "SEAT-ENROLMENT v1",
   "seat": "C1",
-  "did": "did:web:seat-dids.jasperhbenchmarks.workers.dev:seats:c1",
+  "did": "did:web:showcase.squirlos-technologies.com:seats:c1",
   "key_id": "c1-mldsa87-ben-20261121",
   "public_key_sha256": "20791f3e3405f5f50b6c3638d82b3c8c71820c95ddf271f082699c361658ae3b",
   "grant_id": "GR-547769cb550a96ce",
@@ -24,7 +24,7 @@
     }
   ],
   "watermark": "SQRL-C1-20261202-F647-8544413F",
-  "digest": "cd1ff4dd2792558a670fc11decca4634c17d551b68d3fbc61a3defd41e941b16",
+  "digest": "632914aabb546919696e8356d660248431bc5e386df4c73914302cf23b0b2e10",
   "watermark_derivation": {
     "derived_from_digest": "8544413fde1c8959feee673eabe316aa1f126e028226996cf1ea7572dc407b03",
     "derived_at": "2026-12-02T00:00:00Z"
