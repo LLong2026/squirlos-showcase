@@ -1,0 +1,38 @@
+{
+  "version": "SEAT-ENROLMENT v1",
+  "seat": "C3",
+  "did": "did:web:showcase.squirlos-technologies.com:seats:c3",
+  "key_id": "c3-mldsa87-prod-20261103",
+  "public_key_sha256": "5d748b933da830b5df48c07ac6b79426c021fa06edd6d202228b0f32e9f9b30d",
+  "grant_id": "GR-5725e37354998ab6",
+  "grant_fingerprint": "5d748b933da830b5df48c07ac6b79426",
+  "enrolment_nonce": "e876a21d0259a04e04566e7424d319103bd17b694f7ecd188b306878893a674e",
+  "enrolled_at": "2026-12-02T00:00:00Z",
+  "enrolment_type": "registry-derived",
+  "witnesses": [
+    {
+      "seat": "C1",
+      "status": "signed",
+      "signed_at": "2026-12-03T17:35:00Z",
+      "signature": "sha256:49c6f1b9a6f0285e82271c0ef2dc9340f2a66452651bc1ac3246de28cded3727"
+    },
+    {
+      "seat": "C2",
+      "status": "pending",
+      "signed_at": null,
+      "signature": null
+    }
+  ],
+  "watermark": "SQRL-C3-20261202-51AF-2D70B555",
+  "digest": "d7ef532846d773e61ae35557041e35c5279829e39764168858cfe52583bc0405",
+  "watermark_derivation": {
+    "derived_from_digest": "2d70b55596af3bb40a6b6a3a2875dd80d812ebfa073d29a34b867da6baae210c",
+    "derived_at": "2026-12-02T00:00:00Z"
+  },
+  "attestation": {
+    "verified": false,
+    "attested_at": null,
+    "custody": null
+  },
+  "note": "Redacted view. Holder contact details and attestation signature files are not served."
+}
