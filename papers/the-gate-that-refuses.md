@@ -1,6 +1,8 @@
 ---
 title: The gate that refuses
-summary: 'Paper draft, 2 December 2026, revised 4 December 2026: five commercial models behind a deterministic gate with per-model receipts, a 2,782-row chain verifiable end to end, the defect records of both the engine and the checks layer, and the limits that must travel with every claim. CC BY-NC-ND 4.0.'
+status: published
+doi: 10.5281/zenodo.24846399
+summary: 'Published 4 December 2026, DOI 10.5281/zenodo.24846399. Five commercial models behind a deterministic gate with per-model receipts, a 2,782-row chain verifiable end to end, the defect records of both the engine and the checks layer, and the limits that must travel with every claim. CC BY-NC-ND 4.0.'
 ---
 
 # The gate that refuses: what is live, what it has survived, and what it still cannot say
@@ -113,4 +115,4 @@ It does not claim downloads, citations or attention. Those are earned separately
 
 CC BY-NC-ND 4.0, named by the rights holder on 1 December 2026. Attribution required, commercial reuse not permitted, derivative works not permitted, unmodified copies may be shared with credit.
 
-Published 4 December 2026, first on this repository. The citable record is being deposited under the same title in the Squirrel OS community on Zenodo, where the earlier records in this line already sit. Until that deposit exists, this repository copy is the surface.
+Published 4 December 2026 on Zenodo: concept DOI https://doi.org/10.5281/zenodo.24846399, which always resolves to the newest version. A copy is also kept in this repository at papers/the-gate-that-refuses.md.
