@@ -113,4 +113,4 @@ It does not claim downloads, citations or attention. Those are earned separately
 
 CC BY-NC-ND 4.0, named by the rights holder on 1 December 2026. Attribution required, commercial reuse not permitted, derivative works not permitted, unmodified copies may be shared with credit.
 
-Published 4 December 2026, first on this repository. The citable record is deposited under the same title in the Squirrel OS community on Zenodo, where the earlier records in this line already sit.
+Published 4 December 2026, first on this repository. The citable record is being deposited under the same title in the Squirrel OS community on Zenodo, where the earlier records in this line already sit. Until that deposit exists, this repository copy is the surface.
