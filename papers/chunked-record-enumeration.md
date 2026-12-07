@@ -101,3 +101,5 @@ No copy of any particular checker is part of this record. A distributed binary m
 * *The gate that refuses: what is live, what it has survived, and what it still cannot say* — DOI 10.5281/zenodo.24846399. The chain-consistency limit.
 
 * *The other side of tokenization* — DOI 10.5281/zenodo.24756791. The series this note belongs to.
+
+Published 7 December 2026 on Zenodo: DOI https://doi.org/10.5281/zenodo.24888079, open access. A copy is also kept in this repository at papers/chunked-record-enumeration.md.
